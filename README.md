@@ -1,2 +1,2 @@
-# SpaceDalation
+# Space Dilation
 visualize space dilation 
